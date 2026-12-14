@@ -7,6 +7,7 @@ import Community from "@/components/Community";
 import Results from "@/components/Results";
 import Faq from "@/components/Faq";
 import Footer from "@/components/Footer";
+import Opportunities from "@/components/Opportunities";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <Hero />
         <HowItWorks />
         <HubSpotlight />
+        <Opportunities />
         <EarningsCalculator />
         <Community />
         <Results />

@@ -36,11 +36,11 @@ export default function HubSpotlight() {
               ★ Plataforma em destaque
             </span>
             <h2 className="h2">
-              HUB.xyz: de <span className="text-gradient">R$ 10 a R$ 67,50</span> por hora.
+              HUB.xyz: destaque da comunidade.
             </h2>
             <p className="lead">
-              A plataforma que a comunidade mais usa hoje. Paga por hora de vídeo validada, tanto para tarefas em casa
-              quanto para gravações no seu ambiente de trabalho.
+              Atualização verificada em 14/12/2026. O Hub Work lista 15 tarefas em 14 setores. O FAQ informa R$ 35 por
+              hora e bônus diário de até R$ 50 para quem completa 6 horas. Os valores variam por tarefa e aprovação.
             </p>
           </div>
           <a href={HUB_URL} target="_blank" rel="noopener noreferrer" className="btn-primary shrink-0">
@@ -49,6 +49,24 @@ export default function HubSpotlight() {
               <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7-7 7M21 12H3" />
             </svg>
           </a>
+        </div>
+
+        <div className="mt-6 grid gap-4 md:grid-cols-2">
+          <article className="rounded-2xl border border-emerald-200 bg-emerald-50/80 p-5">
+            <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">Campanha Hub Work</p>
+            <p className="mt-2 text-sm leading-relaxed text-slate-700">
+              Faixas divulgadas por setor: <strong>R$ 30 a R$ 67,50/h</strong>. A taxa de R$ 35/h aparece no FAQ
+              aprovado da plataforma; bônus diário de até R$ 50 ao atingir 6h. Prazo não informado publicamente.
+            </p>
+            <p className="mt-3 text-xs text-slate-500">15 tarefas · 14 setores · valores sujeitos à tarefa e validação</p>
+          </article>
+          <article className="rounded-2xl border border-slate-200 bg-white p-5">
+            <p className="text-xs font-bold uppercase tracking-wider text-slate-500">HubEgo-100K · Release #3</p>
+            <p className="mt-2 text-sm leading-relaxed text-slate-700">
+              O Hub anunciou o lançamento em 7/dez. O material foi publicado sob licença CC BY 4.0.
+            </p>
+            <p className="mt-3 text-xs text-slate-500">Anúncio: 7/12/2026</p>
+          </article>
         </div>
 
         <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
@@ -83,13 +101,9 @@ export default function HubSpotlight() {
                     ))}
                   </ul>
                   <div className="mt-6 grid grid-cols-2 gap-3 border-t border-slate-200 pt-5 text-sm">
-                    <div>
-                      <p className="text-slate-500">Seu indicado</p>
-                      <p className="font-semibold text-emerald-600">+{brl(r.level1)} por hora</p>
-                    </div>
-                    <div>
-                      <p className="text-slate-500">Indicado do indicado</p>
-                      <p className="font-semibold text-emerald-600">+{brl(r.level2)} por hora</p>
+                    <div className="col-span-2">
+                      <p className="text-slate-500">Referência da plataforma</p>
+                      <p className="font-semibold text-emerald-700">Valores por hora validada; confirme a tarefa disponível no app.</p>
                     </div>
                   </div>
                 </div>
