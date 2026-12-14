@@ -38,9 +38,10 @@ export default function HubSpotlight() {
           <article className="rounded-2xl border border-emerald-200 bg-emerald-50/80 p-5">
             <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">Campanha Hub Work</p>
             <p className="mt-2 text-sm leading-relaxed text-slate-700">
-              Faixas públicas por setor: <strong>R$ 30 a R$ 67,50 por hora aprovada</strong>. O FAQ geral também
-              menciona R$ 35 por hora aprovada; não trate esse valor como taxa única para todas as tarefas. Bônus diário
-              de até R$ 50 ao atingir 6h. Prazo não informado publicamente.
+              O destaque da página inicial anuncia <strong>até R$ 75/h por gravações aprovadas</strong>. Isso é um teto
+              anunciado, não uma taxa geral nem uma faixa confirmada no painel privado /train. A tabela pública lista
+              <strong> R$ 30 a R$ 67,50/h por setor</strong>, e o FAQ geral menciona R$ 35/h aprovada. Bônus diário de
+              até R$ 50 ao atingir 6h. Prazo não informado publicamente.
             </p>
             <ul className="mt-3 space-y-1 text-xs leading-relaxed text-slate-600">
               <li><strong>R$ 67,50/h:</strong> eventos e espaços</li>
@@ -49,7 +50,7 @@ export default function HubSpotlight() {
               <li><strong>R$ 35/h:</strong> manufatura e restaurantes</li>
               <li><strong>R$ 30/h:</strong> limpeza, hotéis e salões</li>
             </ul>
-            <p className="mt-3 text-xs text-slate-500">Verifique a tarefa e as condições atuais na HUB; taxas específicas podem variar.</p>
+            <p className="mt-3 text-xs text-slate-500">Verifique a tarefa e as condições atuais na HUB; taxas específicas podem variar. O painel privado /train não exibe uma taxa horária geral.</p>
           </article>
           <article className="rounded-2xl border border-slate-200 bg-white p-5">
             <p className="text-xs font-bold uppercase tracking-wider text-slate-500">HubEgo-100K · Release #3</p>

@@ -20,7 +20,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Oportunidades com IA · Ganhe treinando inteligência artificial",
   description:
-    "Grave tarefas do dia a dia para treinar IA. A HUB divulga taxas de R$ 30 a R$ 67,50 por hora aprovada, conforme setor e tarefa. Confira condições atuais e oportunidades.",
+    "Grave tarefas para treinar IA. A HUB anuncia até R$ 75/h por gravações aprovadas; a tabela pública por setor lista R$ 30 a R$ 67,50/h. Confira as condições atuais.",
   keywords: [
     "Treinar IA",
     "Treinamento de IA",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Ganhe dinheiro treinando IA",
     description:
-      "Faixas públicas de R$ 30 a R$ 67,50 por hora aprovada, conforme setor e tarefa. Confira as condições atuais na HUB.",
+      "A HUB anuncia até R$ 75/h por gravações aprovadas. A tabela pública por setor lista R$ 30 a R$ 67,50/h. Confira as condições atuais.",
     images: ["/hero-person.jpg"],
     locale: "pt_BR",
     type: "website",

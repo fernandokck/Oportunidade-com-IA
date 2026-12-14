@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     q: "Qual a diferença entre tarefa residencial e comercial?",
-    a: "A página pública da HUB lista faixas entre R$ 30 e R$ 67,50 por hora aprovada, conforme o setor e a tarefa. O FAQ geral também menciona R$ 35 por hora aprovada. Confira a tarefa e as condições atuais no app; as taxas específicas podem variar.",
+    a: "O destaque da página inicial da HUB anuncia até R$ 75 por hora de gravações aprovadas. A tabela pública por setor lista R$ 30 a R$ 67,50 por hora, e o FAQ geral menciona R$ 35 por hora aprovada. O painel privado /train não informa uma taxa geral. Confira a tarefa e as condições atuais no app; os valores podem variar.",
   },
   {
     q: "Preciso de equipamento caro?",

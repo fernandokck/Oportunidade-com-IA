@@ -31,7 +31,7 @@ const BALLOONS = [
   {
     step: "4 · Envie",
     title: "Vídeo aprovado",
-    text: "R$ 30 a R$ 67,50 por hora aprovada, conforme setor",
+    text: "Até R$ 75/h anunciados; faixas por setor de R$ 30 a R$ 67,50/h",
     icon: "✅",
     pos: "left-[calc(100%-80px)] bottom-[8%]",
     delay: "1.8s",
@@ -152,7 +152,7 @@ export default function Hero() {
 
           <dl className="mt-9 grid max-w-lg grid-cols-3 gap-3">
             {[
-              ["R$ 30–67,50/h", "faixas por setor/tarefa aprovada"],
+              ["Até R$ 75/h", "destaque da HUB; não é taxa geral"],
               ["15 tarefas", "em 14 setores"],
               ["Zero", "experiência exigida"],
             ].map(([v, l]) => (
