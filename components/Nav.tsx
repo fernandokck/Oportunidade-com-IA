@@ -9,7 +9,6 @@ const links = [
   { href: "#como-funciona", label: "Como funciona" },
   { href: "#hub", label: "HUB.xyz" },
   { href: "#oportunidades", label: "Oportunidades" },
-  { href: "#calculadora", label: "Calculadora" },
   { href: "#comunidade", label: "Comunidade" },
   ...(RESULTS.length ? [{ href: "#resultados", label: "Resultados" }] : []),
   { href: "#faq", label: "Dúvidas" },

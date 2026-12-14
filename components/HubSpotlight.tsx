@@ -1,21 +1,4 @@
-import { HUB_URL, RATES, brl } from "@/lib/site";
-
-const tiers = [
-  {
-    key: "residencial" as const,
-    label: "Tarefas residenciais",
-    img: "/hero-person.jpg",
-    alt: "Pessoa gravando tarefas em casa",
-    examples: ["Cozinhar", "Lavar louça", "Dobrar roupas", "Organizar", "Limpeza"],
-  },
-  {
-    key: "comercial" as const,
-    label: "Tarefas comerciais",
-    img: "/worker-tech.jpg",
-    alt: "Profissional em ambiente de trabalho",
-    examples: ["Elétrica", "Paisagismo", "Costura", "Climatização", "Inspeção"],
-  },
-];
+import { HUB_URL } from "@/lib/site";
 
 const videos = [
   { id: "cjQNlW67_os", title: "Como gravar e evitar rejeições" },
@@ -39,8 +22,8 @@ export default function HubSpotlight() {
               HUB.xyz: destaque da comunidade.
             </h2>
             <p className="lead">
-              Atualização verificada em 14/12/2026. O Hub Work lista 15 tarefas em 14 setores. O FAQ informa R$ 35 por
-              hora e bônus diário de até R$ 50 para quem completa 6 horas. Os valores variam por tarefa e aprovação.
+              Atualização verificada em 14/12/2026. O Hub Work lista 15 tarefas em 14 setores. A página pública
+              informa remuneração por tarefa aprovada, com taxas específicas que variam por setor.
             </p>
           </div>
           <a href={HUB_URL} target="_blank" rel="noopener noreferrer" className="btn-primary shrink-0">
@@ -55,10 +38,18 @@ export default function HubSpotlight() {
           <article className="rounded-2xl border border-emerald-200 bg-emerald-50/80 p-5">
             <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">Campanha Hub Work</p>
             <p className="mt-2 text-sm leading-relaxed text-slate-700">
-              Faixas divulgadas por setor: <strong>R$ 30 a R$ 67,50/h</strong>. A taxa de R$ 35/h aparece no FAQ
-              aprovado da plataforma; bônus diário de até R$ 50 ao atingir 6h. Prazo não informado publicamente.
+              Faixas públicas por setor: <strong>R$ 30 a R$ 67,50 por hora aprovada</strong>. O FAQ geral também
+              menciona R$ 35 por hora aprovada; não trate esse valor como taxa única para todas as tarefas. Bônus diário
+              de até R$ 50 ao atingir 6h. Prazo não informado publicamente.
             </p>
-            <p className="mt-3 text-xs text-slate-500">15 tarefas · 14 setores · valores sujeitos à tarefa e validação</p>
+            <ul className="mt-3 space-y-1 text-xs leading-relaxed text-slate-600">
+              <li><strong>R$ 67,50/h:</strong> eventos e espaços</li>
+              <li><strong>R$ 50/h:</strong> hidráulica, climatização e elétrica</li>
+              <li><strong>R$ 40/h:</strong> construção, serviços automotivos, marcenaria, alimentos, varejo, armazém e agricultura</li>
+              <li><strong>R$ 35/h:</strong> manufatura e restaurantes</li>
+              <li><strong>R$ 30/h:</strong> limpeza, hotéis e salões</li>
+            </ul>
+            <p className="mt-3 text-xs text-slate-500">Verifique a tarefa e as condições atuais na HUB; taxas específicas podem variar.</p>
           </article>
           <article className="rounded-2xl border border-slate-200 bg-white p-5">
             <p className="text-xs font-bold uppercase tracking-wider text-slate-500">HubEgo-100K · Release #3</p>
@@ -67,49 +58,6 @@ export default function HubSpotlight() {
             </p>
             <p className="mt-3 text-xs text-slate-500">Anúncio: 7/12/2026</p>
           </article>
-        </div>
-
-        <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
-          {tiers.map((t) => {
-            const r = RATES[t.key];
-            return (
-              <article key={t.key} className="card group overflow-hidden">
-                <div className="relative h-48 overflow-hidden">
-                  <img
-                    src={t.img}
-                    alt={t.alt}
-                    className="h-full w-full object-cover object-[50%_30%] transition duration-700 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-white/90 via-white/10 to-transparent" />
-                  <span className="absolute left-5 top-5 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-ink shadow-soft backdrop-blur">
-                    {t.label}
-                  </span>
-                </div>
-                <div className="p-7 pt-2">
-                  <p className="font-display text-5xl font-extrabold tracking-tight text-ink">
-                    {brl(r.hour)}
-                    <span className="ml-1 text-lg font-semibold text-slate-500">/hora</span>
-                  </p>
-                  <p className="mt-2 text-sm text-slate-500">
-                    12 horas = <strong className="text-ink">{brl(r.hour * 12)}</strong>
-                  </p>
-                  <ul className="mt-5 flex flex-wrap gap-2">
-                    {t.examples.map((e) => (
-                      <li key={e} className="rounded-full border border-slate-200 px-3 py-1 text-xs text-slate-600">
-                        {e}
-                      </li>
-                    ))}
-                  </ul>
-                  <div className="mt-6 grid grid-cols-2 gap-3 border-t border-slate-200 pt-5 text-sm">
-                    <div className="col-span-2">
-                      <p className="text-slate-500">Referência da plataforma</p>
-                      <p className="font-semibold text-emerald-700">Valores por hora validada; confirme a tarefa disponível no app.</p>
-                    </div>
-                  </div>
-                </div>
-              </article>
-            );
-          })}
         </div>
 
         <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">

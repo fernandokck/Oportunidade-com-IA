@@ -9,11 +9,7 @@ const faqs = [
   },
   {
     q: "Qual a diferença entre tarefa residencial e comercial?",
-    a: "Residenciais são gravadas em casa e pagam a partir de R$ 10 por hora validada. Comerciais são gravadas em ambiente de trabalho e chegam a R$ 67,50 por hora validada.",
-  },
-  {
-    q: "Como funcionam os ganhos por indicação?",
-    a: "Quando alguém se cadastra pelo seu link, você ganha R$ 1,00 por hora residencial validada dessa pessoa e R$ 2,00 por hora comercial. Se ela também indicar outras pessoas, você ganha R$ 0,75 (residencial) e R$ 1,50 (comercial) por hora validada dessas pessoas.",
+    a: "A página pública da HUB lista faixas entre R$ 30 e R$ 67,50 por hora aprovada, conforme o setor e a tarefa. O FAQ geral também menciona R$ 35 por hora aprovada. Confira a tarefa e as condições atuais no app; as taxas específicas podem variar.",
   },
   {
     q: "Preciso de equipamento caro?",

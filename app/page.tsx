@@ -2,7 +2,6 @@ import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import HowItWorks from "@/components/HowItWorks";
 import HubSpotlight from "@/components/HubSpotlight";
-import EarningsCalculator from "@/components/EarningsCalculator";
 import Community from "@/components/Community";
 import Results from "@/components/Results";
 import Faq from "@/components/Faq";
@@ -18,7 +17,6 @@ export default function Home() {
         <HowItWorks />
         <HubSpotlight />
         <Opportunities />
-        <EarningsCalculator />
         <Community />
         <Results />
         <Faq />

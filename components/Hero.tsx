@@ -31,7 +31,7 @@ const BALLOONS = [
   {
     step: "4 · Envie",
     title: "Vídeo aprovado",
-    text: "+ R$ 10 a R$ 67,50 por hora",
+    text: "R$ 30 a R$ 67,50 por hora aprovada, conforme setor",
     icon: "✅",
     pos: "left-[calc(100%-80px)] bottom-[8%]",
     delay: "1.8s",
@@ -152,8 +152,8 @@ export default function Hero() {
 
           <dl className="mt-9 grid max-w-lg grid-cols-3 gap-3">
             {[
-              ["R$ 10/h", "tarefas residenciais"],
-              ["R$ 67,50/h", "tarefas comerciais"],
+              ["R$ 30–67,50/h", "faixas por setor/tarefa aprovada"],
+              ["15 tarefas", "em 14 setores"],
               ["Zero", "experiência exigida"],
             ].map(([v, l]) => (
               <div key={l} className="rounded-2xl border border-slate-200/70 bg-white/70 px-4 py-3 shadow-soft">
