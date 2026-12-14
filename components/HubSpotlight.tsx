@@ -34,24 +34,54 @@ export default function HubSpotlight() {
           </a>
         </div>
 
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
-          <article className="rounded-2xl border border-emerald-200 bg-emerald-50/80 p-5">
-            <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">Campanha Hub Work</p>
-            <p className="mt-2 text-sm leading-relaxed text-slate-700">
-              O destaque da página inicial anuncia <strong>até R$ 75/h por gravações aprovadas</strong>. Isso é um teto
-              anunciado, não uma taxa geral nem uma faixa confirmada no painel privado /train. A tabela pública lista
-              <strong> R$ 30 a R$ 67,50/h por setor</strong>, e o FAQ geral menciona R$ 35/h aprovada. Bônus diário de
-              até R$ 50 ao atingir 6h. Prazo não informado publicamente.
-            </p>
-            <ul className="mt-3 space-y-1 text-xs leading-relaxed text-slate-600">
-              <li><strong>R$ 67,50/h:</strong> eventos e espaços</li>
-              <li><strong>R$ 50/h:</strong> hidráulica, climatização e elétrica</li>
-              <li><strong>R$ 40/h:</strong> construção, serviços automotivos, marcenaria, alimentos, varejo, armazém e agricultura</li>
-              <li><strong>R$ 35/h:</strong> manufatura e restaurantes</li>
-              <li><strong>R$ 30/h:</strong> limpeza, hotéis e salões</li>
-            </ul>
-            <p className="mt-3 text-xs text-slate-500">Verifique a tarefa e as condições atuais na HUB; taxas específicas podem variar. O painel privado /train não exibe uma taxa horária geral.</p>
-          </article>
+        <div className="mt-7 overflow-hidden rounded-3xl border border-emerald-200 bg-white shadow-soft">
+          <div className="grid lg:grid-cols-[0.82fr_1.18fr]">
+            <div className="relative min-h-64 overflow-hidden bg-slate-900 lg:min-h-full">
+              <img
+                src="/worker-tech.jpg"
+                alt="Imagem ilustrativa de profissional em ambiente de trabalho"
+                className="absolute inset-0 h-full w-full object-cover object-center"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-900/10 to-transparent" />
+              <div className="absolute inset-x-5 bottom-5 text-white">
+                <span className="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold backdrop-blur">HUB WORK · 15 tarefas · 14 setores</span>
+                <p className="mt-3 max-w-sm font-display text-2xl font-bold leading-tight">Gravações aprovadas, com valores por atividade.</p>
+                <p className="mt-1 text-xs text-white/80">Imagem ilustrativa, não representa uma campanha específica.</p>
+              </div>
+            </div>
+            <article className="p-5 sm:p-7 lg:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">Campanha Hub Work</p>
+                <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-800">Atualizado em 14/12/2026</span>
+              </div>
+              <div className="mt-4 rounded-2xl bg-gradient-to-r from-emerald-50 to-teal-50 p-4 sm:p-5">
+                <p className="text-sm font-medium text-slate-600">Destaque da página oficial</p>
+                <p className="mt-1 font-display text-3xl font-extrabold tracking-tight text-emerald-800 sm:text-4xl">Até R$ 75/h</p>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600">Teto anunciado por gravações aprovadas. Não é taxa geral nem faixa confirmada no painel privado /train.</p>
+              </div>
+              <div className="mt-5">
+                <div className="flex items-end justify-between gap-2">
+                  <h3 className="font-display text-lg font-bold text-ink">Taxas públicas por setor</h3>
+                  <span className="text-xs text-slate-500">R$ por hora aprovada</span>
+                </div>
+                <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+                  <li className="rounded-xl border border-slate-200 p-3 text-xs leading-relaxed"><strong className="block text-base text-ink">R$ 67,50</strong>Eventos e espaços</li>
+                  <li className="rounded-xl border border-slate-200 p-3 text-xs leading-relaxed"><strong className="block text-base text-ink">R$ 50</strong>Hidráulica, climatização e elétrica</li>
+                  <li className="rounded-xl border border-slate-200 p-3 text-xs leading-relaxed"><strong className="block text-base text-ink">R$ 40</strong>Construção, automotivo, marcenaria, alimentos, varejo, armazém e agricultura</li>
+                  <li className="rounded-xl border border-slate-200 p-3 text-xs leading-relaxed"><strong className="block text-base text-ink">R$ 35</strong>Manufatura e restaurantes</li>
+                  <li className="rounded-xl border border-slate-200 p-3 text-xs leading-relaxed sm:col-span-2"><strong className="block text-base text-ink">R$ 30</strong>Limpeza, hotéis e salões</li>
+                </ul>
+              </div>
+              <p className="mt-4 text-xs leading-relaxed text-slate-500">O FAQ geral também cita R$ 35/h aprovada. Há bônus diário de até R$ 50 ao atingir 6h. Verifique a tarefa e as condições atuais na HUB; taxas específicas podem variar. Prazo não informado publicamente.</p>
+              <a href={HUB_URL} target="_blank" rel="noopener noreferrer" className="btn-primary mt-5 w-full sm:w-auto">
+                Criar conta com meu link indicado
+                <svg className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7-7 7M21 12H3" /></svg>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <div className="mt-4">
           <article className="rounded-2xl border border-slate-200 bg-white p-5">
             <p className="text-xs font-bold uppercase tracking-wider text-slate-500">HubEgo-100K · Release #3</p>
             <p className="mt-2 text-sm leading-relaxed text-slate-700">

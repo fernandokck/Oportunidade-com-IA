@@ -139,8 +139,8 @@ export default function Hero() {
           </p>
 
           <div className="mt-7 flex flex-wrap gap-3">
-            <a href="#calculadora" className="btn-primary">
-              Calcular meus ganhos
+            <a href="#hub" className="btn-primary">
+              Ver campanhas HUB
               <svg className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
