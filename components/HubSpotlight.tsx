@@ -38,8 +38,8 @@ export default function HubSpotlight() {
           <div className="grid lg:grid-cols-[0.82fr_1.18fr]">
             <div className="relative min-h-64 overflow-hidden bg-slate-900 lg:min-h-full">
               <img
-                src="/worker-tech.jpg"
-                alt="Imagem ilustrativa de profissional em ambiente de trabalho"
+                src="/hub-pov-gravacao.png"
+                alt="Mulher e homem usando suportes de cabeça com celulares para gravar tarefas domésticas e comerciais"
                 className="absolute inset-0 h-full w-full object-cover object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-900/10 to-transparent" />
