@@ -1,4 +1,4 @@
-export const HUB_URL = "https://ai.hub.xyz/r/DEBIN5";
+export const HUB_URL = "https://app.hub.xyz/r/DEBIN5";
 export const COMMUNITY_URL = "https://t.me/+6t10DYAbKAM4NWUx";
 export const HEAD_MOUNT_URL = "https://s.shopee.com.br/20unTpATT6";
 
