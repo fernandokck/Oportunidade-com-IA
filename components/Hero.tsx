@@ -31,7 +31,7 @@ const BALLOONS = [
   {
     step: "4 · Envie",
     title: "Vídeo aprovado",
-    text: "Base até R$ 67,50/h por setor; bônus temporários à parte",
+    text: "Base até R$ 42,50/h por setor; bônus temporários à parte",
     icon: "✅",
     pos: "left-[calc(100%-80px)] bottom-[8%]",
     delay: "1.8s",
@@ -152,7 +152,7 @@ export default function Hero() {
 
           <dl className="mt-9 grid max-w-lg grid-cols-3 gap-3">
             {[
-              ["Até R$ 67,50/h", "taxa base; bônus são separados"],
+              ["Até R$ 42,50/h", "taxa base; bônus são separados"],
               ["15 tarefas", "em 14 setores"],
               ["Zero", "experiência exigida"],
             ].map(([v, l]) => (

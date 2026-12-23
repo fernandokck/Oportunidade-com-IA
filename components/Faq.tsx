@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     q: "Qual a diferença entre tarefa residencial e comercial?",
-    a: "A tabela pública da HUB lista taxas-base de R$ 30 a R$ 67,50 por hora aprovada, conforme o setor. Em 15/12/2026, a página também mostrava uma Blitz temporária de +10% e Daily Boost de +R$ 5 na primeira hora do dia. No exemplo de Eventos e espaços, os bônus elevam R$ 67,50 para R$ 79,25 enquanto estiverem ativos e a gravação for aprovada. O FAQ geral menciona R$ 35 por hora aprovada. O painel privado /train não informa uma taxa geral; confira valores e condições atuais no app.",
+    a: "Em 23/12/2026, a HUB listava taxas-base de R$ 20 a R$ 42,50 por hora aprovada para gravar no trabalho, conforme o setor, e de R$ 7,50 a R$ 15,65 para tarefas de casa. No trabalho, a Blitz soma +20% até 27/12/2026. Valores e bônus podem mudar; confira as condições atuais na HUB antes de gravar.",
   },
   {
     q: "Preciso de equipamento caro?",
