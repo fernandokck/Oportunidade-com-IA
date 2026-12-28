@@ -22,8 +22,8 @@ export default function HubSpotlight() {
               HUB.xyz: destaque da comunidade.
             </h2>
             <p className="lead">
-              Atualização verificada em 23/12/2026: as taxas da HUB mudaram. O Hub Work lista 15 tarefas em 14 setores. A página pública
-              mantém a remuneração base por setor e mostra bônus temporários em separado.
+              Atualização verificada em 28/12/2026. O Hub Work lista 15 tarefas em 14 setores. A página pública
+              mantém a remuneração base por setor e mostra os bônus em separado.
             </p>
           </div>
           <a href={HUB_URL} target="_blank" rel="noopener noreferrer" className="btn-primary shrink-0">
@@ -52,12 +52,12 @@ export default function HubSpotlight() {
             <article className="p-5 sm:p-7 lg:p-8">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">Campanha Hub Work</p>
-                <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-800">Atualizado em 23/12/2026</span>
+                <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-800">Atualizado em 28/12/2026</span>
               </div>
               <div className="mt-4 rounded-2xl bg-gradient-to-r from-emerald-50 to-teal-50 p-4 sm:p-5">
                 <p className="text-sm font-medium text-slate-600">Maior taxa base da tabela pública</p>
                 <p className="mt-1 font-display text-3xl font-extrabold tracking-tight text-emerald-800 sm:text-4xl">Até R$ 42,50/h</p>
-                <p className="mt-1 text-xs leading-relaxed text-slate-600">Base de Agricultura e paisagismo por hora aprovada. Com a Blitz de +20%, vai a R$ 51/h até 27/12/2026. A base citada no FAQ é R$ 20/h.</p>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600">Base de Agricultura e paisagismo por hora aprovada. A base citada no FAQ é R$ 20/h.</p>
               </div>
               <div className="mt-5">
                 <div className="flex items-end justify-between gap-2">
@@ -71,15 +71,14 @@ export default function HubSpotlight() {
                   <li className="rounded-xl border border-slate-200 p-3 text-xs leading-relaxed"><strong className="block text-base text-ink">R$ 25</strong>Fabricação de alimentos, varejo, supermercados e hotéis</li>
                   <li className="rounded-xl border border-slate-200 p-3 text-xs leading-relaxed sm:col-span-2"><strong className="block text-base text-ink">R$ 20</strong>Marcenaria, hidráulica, climatização, elétrica, salões e spas</li>
                 </ul>
-                <p className="mt-3 text-xs leading-relaxed text-slate-600"><strong>Tarefas de casa:</strong> R$ 7,50 a R$ 15,65 por hora aprovada, com 72 tarefas em 12 setores.</p>
+                <p className="mt-3 text-xs leading-relaxed text-slate-600"><strong>Tarefas de casa:</strong> R$ 7,50 a R$ 12,50 por hora aprovada, com 72 tarefas em 12 setores.</p>
               </div>
               <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs leading-relaxed text-slate-700">
-                <p><strong>Blitz no trabalho:</strong> +20% sobre a taxa base em todos os setores até 27/12/2026.</p>
+                <p><strong>Blitz:</strong> bônus temporário sobre a taxa base. Nenhuma Blitz ativa foi vista em 28/12/2026; confira na página de bônus.</p>
                 <p className="mt-2"><strong>Daily Boost:</strong> bônus na primeira hora, em dias de Daily Boost. As páginas da HUB mostram valores diferentes (R$ 5 e R$ 20); confira antes de gravar.</p>
-                <p className="mt-2"><strong>Oficina do Papai Noel:</strong> até 25/12/2026, grave 30 minutos por dia e abra um presente. Exige conta; o valor dos presentes não foi publicado.</p>
                 <p className="mt-2">Prazo da campanha não informado. Valores e bônus podem mudar.</p>
               </div>
-              <p className="mt-3 text-xs text-slate-500">Fontes verificadas em 23/12/2026: <a className="underline" href="https://app.hub.xyz/" target="_blank" rel="noopener noreferrer">tarefas e taxas</a> · <a className="underline" href="https://app.hub.xyz/bonus" target="_blank" rel="noopener noreferrer">bônus</a>.</p>
+              <p className="mt-3 text-xs text-slate-500">Fontes verificadas em 28/12/2026: <a className="underline" href="https://app.hub.xyz/" target="_blank" rel="noopener noreferrer">tarefas e taxas</a> · <a className="underline" href="https://app.hub.xyz/bonus" target="_blank" rel="noopener noreferrer">bônus</a>.</p>
               <a href={HUB_URL} target="_blank" rel="noopener noreferrer" className="btn-primary mt-5 w-full sm:w-auto">
                 Criar conta com meu link indicado
                 <svg className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7-7 7M21 12H3" /></svg>

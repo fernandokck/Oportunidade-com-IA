@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     q: "Qual a diferença entre tarefa residencial e comercial?",
-    a: "Em 23/12/2026, a HUB listava taxas-base de R$ 20 a R$ 42,50 por hora aprovada para gravar no trabalho, conforme o setor, e de R$ 7,50 a R$ 15,65 para tarefas de casa. No trabalho, a Blitz soma +20% até 27/12/2026. Valores e bônus podem mudar; confira as condições atuais na HUB antes de gravar.",
+    a: "Em 28/12/2026, a HUB listava taxas-base de R$ 20 a R$ 42,50 por hora aprovada para gravar no trabalho, conforme o setor, e de R$ 7,50 a R$ 12,50 para tarefas de casa. Valores e bônus podem mudar; confira as condições atuais na HUB antes de gravar.",
   },
   {
     q: "Preciso de equipamento caro?",
