@@ -20,9 +20,9 @@ const projects = [
   {
     name: "KGeN · atualização da comunidade",
     category: "Notícia",
-    reward: "US$ 400 mil+ em ganhos reportados em 7 dias",
-    detail: "Resumo de uma publicação de 14/dez da conta oficial. A publicação não detalha, nesse trecho, como os ganhos se distribuem entre tarefas ou participantes.",
-    date: "Publicado em 14/12/2026",
+    reward: "US$ 310 mil+ em ganhos reportados em 7 dias",
+    detail: "Resumo de uma publicação de 29/dez da conta oficial. É uma alegação da empresa, não uma taxa nem uma tarefa. A publicação não detalha como os ganhos se distribuem entre tarefas ou participantes.",
+    date: "Publicado em 29/12/2026",
     href: "https://x.com/KGeN_IO",
     action: "Ver atualizações oficiais",
   },
@@ -38,7 +38,7 @@ export default function Opportunities() {
             <h2 className="h2">Outros projetos e notícias</h2>
             <p className="lead">Informações encontradas em páginas e publicações públicas. Confira os requisitos no destino antes de começar.</p>
           </div>
-          <span className="mb-1 text-xs text-slate-500">Consulta: 14/12/2026</span>
+          <span className="mb-1 text-xs text-slate-500">Data da consulta em cada cartão</span>
         </div>
         <div className="mt-7 grid gap-4 lg:grid-cols-3">
           {projects.map((project) => (
